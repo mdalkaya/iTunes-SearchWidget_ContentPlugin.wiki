@@ -28,6 +28,10 @@ CORS determines whether to allow sharing of resources in a cross-origin request 
 
 How CORS Works
 In the simplest case, your browser script makes a GET request for a resource from a server in another domain. Depending on the CORS configuration of that server, if the request is from a domain that's authorized to submit GET requests, the cross-origin server responds by returning the requested resource.
+
+![CORS](https://docs.aws.amazon.com/sdk-for-javascript/v2/developer-guide/images/cors-overview.png)
+
 If either the requesting domain or the type of HTTP request is not authorized, the request is denied. However, CORS makes it possible to preflight the request before actually submitting it. In this case, a preflight request is made in which the OPTIONS access request operation is sent. If the cross-origin server's CORS configuration grants access to the requesting domain, the server sends back a preflight response that lists all the HTTP request types that the requesting domain can make on the requested resource.
+
 
  
