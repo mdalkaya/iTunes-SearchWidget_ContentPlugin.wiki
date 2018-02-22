@@ -17,7 +17,7 @@ URL: https://git-scm.com/download/win (default Instalation)
 
 
 
-# Connect to NewsBoard
+# Connect to the Client-API (OpenMedia or NewsBoard)
 
 
 # Cross-Origin Resource Sharing (CORS)
